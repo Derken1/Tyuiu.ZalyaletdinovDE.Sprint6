@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Tyuiu.ZalyaletdinovDe.Sprint6.Task7.V19.Properties {
+namespace Tyuiu.ZalyaletdinovDE.Sprint6.Task7.V19.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace Tyuiu.ZalyaletdinovDe.Sprint6.Task7.V19.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Tyuiu.ZalyaletdinovDe.Sprint6.Task7.V19.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Tyuiu.ZalyaletdinovDE.Sprint6.Task7.V19.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
