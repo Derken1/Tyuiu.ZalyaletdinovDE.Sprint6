@@ -29,7 +29,7 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint6.Task2.V11
 
                 valueArray = ds.GetMassFunction(startStep, stopStep);
 
-                this.chartFunc_ZDE.Titles.Add("График функции sin(x)");
+                this.chartFunc_ZDE.Titles.Add("График функции Math.Cos(x) / (x + 1) - Math.Cos(x) * 1.3 + 3 * x");
 
                 this.chartFunc_ZDE.ChartAreas[0].AxisX.Title = "Ось X";
                 this.chartFunc_ZDE.ChartAreas[0].AxisX.Title = "Ось Y";
