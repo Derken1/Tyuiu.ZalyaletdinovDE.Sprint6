@@ -1,4 +1,5 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint6;
+﻿using System;
+using tyuiu.cources.programming.interfaces.Sprint6;
 
 namespace Tyuiu.ZalyaletdinovDE.Sprint6.Task3.V23.Lib
 {
@@ -7,22 +8,18 @@ namespace Tyuiu.ZalyaletdinovDE.Sprint6.Task3.V23.Lib
         public int[,] Calculate(int[,] matrix)
         {
             int rows = matrix.GetLength(0);
-            int cols = matrix.GetLength(1);
+            int[] colArray = new int[rows];
 
-            for (int i = 0; i < rows - 1; i++)
+            for (int i = 0; i < rows; i++)
             {
-                for (int k = i + 1; k < rows; k++)
-                {
-                    if (matrix[i, 1] > matrix[k, 1])
-                    {
-                        for (int j = 0; j < cols; j++)
-                        {
-                            int temp = matrix[i, j];
-                            matrix[i, j] = matrix[k, j];
-                            matrix[k, j] = temp;
-                        }
-                    }
-                }
+                colArray[i] = matrix[i, 1];
+            }
+
+            Array.Sort(colArray);
+
+            for (int i = 0; i < rows; i++)
+            {
+                matrix[i, 1] = colArray[i];
             }
 
             return matrix;
